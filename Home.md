@@ -108,18 +108,17 @@ In Workflowy, each outline item---bullet---can have its own note. The notes of b
 2. Setting
 3. Time
 4. Relationships with other blocks
-5. Continuity notes
 
-While each item is optional, there are some requirements as to their order.
+While each item is optional, there are requirements as to their order.
 
-The three anchoring items, PoV, setting and time, must reside on the first line, but within that line can be in any order. A line is defined as any text following a return/enter and ends in a return/enter.
+Three anchoring items, PoV, setting and time, must reside on the first line, but within that line can be in any order.
 
 Following the anchors are relationships. Each relationship occupies a whole line, holds a description of the relationship and a WorkFlowy link to the related block. The order of these two has meaning. The relationship is meant to be read as an English sentence, where the current block is assumed on the opposite side of the description than the link. For example, these links below, where … represents the imagined current block:
 
 - [Linked block] foreshadows …<br/>the direction is from link to current
 - … foreshadows [Linked block]<br/>the direction is from current to link
 
-The first line that cannot be a relationship is that start of any continuity notes. This text continues until the end of the WorkFlowy note or until a line containing only “---” or “===" is encountered.
+The first line that cannot be a relationship is the start of any notes. This text continues until the end of the Workflowy note or until a line containing only “---” or “===" is encountered.
 
 Text beyond the “---” is reserved for future use. Text beyond “===" is ignored by MonkeyTale.
 
