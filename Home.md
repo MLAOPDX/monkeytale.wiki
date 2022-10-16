@@ -102,7 +102,7 @@ All non-paragraph blocks are identified by starting with their block type follow
 
 For header blocks, which includes quote and verse, the name is the header title. For the non-header block scene, the name is considered to be an outline. A paragraph block has no block type or name. Its text is the paragraph content itself.
 
-In Workflowy each outline item---bullet---can have its own note. The notes of blocks have a special meaning for MonkeyTale. It is in these notes that five additional pieces of information can be written:
+In Workflowy, each outline item---bullet---can have its own note. The notes of blocks have a special meaning for MonkeyTale. It is in these notes that five additional pieces of information can be written:
 
 1. Point-of-view character (PoV)
 2. Setting
@@ -127,10 +127,10 @@ Text beyond the “---” is reserved for future use. Text beyond “===" is ign
 
 ## Technology Decisions
 
-MonkeyTale needs to work without any software installed on the user's system other than a browser, which is assumed to be already present.
+MonkeyTale should not require any software installation on the user's system apart from a browser, which is assumed to be already present.
 
-- [Workflowy](https://workflowy.com) as writing platform. Workflowy supports multi-platform, offline editing.
-- [GitHub](https://github.com) as the store for exported OPML and the associated MonkeyTale plugin outputs. GitHub supports multi-platform offline storage to read or backup the MonkeyTale plugin output.
-- [GitHub Actions](https://github.com/features/actions) as execution platform, so nothing will have to be installed on the user's system other than [GitHub Desktop](https://desktop.github.com/). There is no offline alternative to refresh the MonkeyTale plugin output.
+- [Workflowy](https://workflowy.com) as writing platform. Workflowy supports multi-platform offline editing.
+- [GitHub](https://github.com) as the store for exported OPML and the associated MonkeyTale plugin outputs. GitHub Desktop allows users to pull down the produced output to their local machine.
+- [GitHub Actions](https://github.com/features/actions) as execution platform. There is no offline alternative to refresh the MonkeyTale plugin output.
 - [GitHub Repo Templates](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-template-repository) as the [quick start template](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
 - [Python 3](https://www.python.org/) as the programming language for MonkeyTale and any plugins that folks might want to build.
